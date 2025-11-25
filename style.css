@@ -8,6 +8,21 @@ body {
     background: #fff;
 }
 
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    text-decoration: none;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
 header {
     position: fixed;
     top: 0;
@@ -50,6 +65,12 @@ section {
 article {
     height: 200px;
     border: 2px solid #000;
+    padding: 10px;
+}
+
+article h2 {
+    font-size: 14px;
+    font-weight: normal;
 }
 
 footer {
@@ -62,4 +83,23 @@ footer {
     border: 2px solid #000;
     border-bottom: none;
     background: #fff;
+}
+
+@media (max-width: 768px) {
+    aside {
+        display: none;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    section {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        width: 100%;
+        left: 0;
+    }
 }
