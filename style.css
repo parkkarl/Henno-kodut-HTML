@@ -41,7 +41,7 @@ nav {
 aside {
     position: fixed;
     left: 0;
-    top: 60px;
+    top: 61px;
     width: 200px;
     height: calc(100vh - 140px);
     border: 1px solid #000;
@@ -51,7 +51,7 @@ aside {
 
 main {
     margin-left: 200px;
-    margin-top: 60px;
+    margin-top: 150px;
     padding: 20px;
     min-height: calc(100vh - 140px);
 }
